@@ -29,7 +29,7 @@ digraph dependencies {
     "roo_scheduler" [label="roo_scheduler\n2.4.0", fillcolor="#b1dbab", color="red"];
     "roo_testing" [label="roo_testing\n3.0.0", fillcolor="#b1dbab", color="black"];
     "roo_threads" [label="roo_threads\n1.4.0", fillcolor="#b1dbab", color="red"];
-    "roo_time" [label="roo_time\n2.2.1", fillcolor="plum", color="red"];
+    "roo_time" [label="roo_time\n2.2.2", fillcolor="#b1dbab", color="black"];
     "roo_time_ds3231" [label="roo_time_ds3231\n3.0.0", fillcolor="#b1dbab", color="red"];
     "roo_transceivers" [label="roo_transceivers\n1.4.0", fillcolor="#b1dbab", color="red"];
     "roo_transport" [label="roo_transport\n1.3.0", fillcolor="#b1dbab", color="red"];
@@ -69,8 +69,8 @@ digraph dependencies {
     "roo_rtc" -> "roo_io";
     "roo_scheduler" -> "roo_collections" [color=red, fontcolor=red, label="2.0.2\n(latest: 2.1.0)"];
     "roo_scheduler" -> "roo_threads";
-    "roo_threads" -> "roo_time";
-    "roo_time" -> "roo_testing" [color=red, fontcolor=red, label="2.7.0\n(latest: 3.0.0)"];
+    "roo_threads" -> "roo_time" [color=red, fontcolor=red, label="2.2.1\n(latest: 2.2.2)"];
+    "roo_time" -> "roo_testing";
     "roo_time" -> "roo_backport";
     "roo_time_ds3231" -> "roo_rtc";
     "roo_transceivers" -> "roo_pb" [color=red, fontcolor=red, label="1.0.0\n(latest: 1.0.1)"];
