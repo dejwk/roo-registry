@@ -18,10 +18,10 @@ digraph dependencies {
     "roo_icons" [label="roo_icons\n1.2.6", fillcolor="#b1dbab", color="red"];
     "roo_io" [label="roo_io\n2.5.0", fillcolor="khaki", color="red"];
     "roo_locale" [label="roo_locale\n1.2.0", fillcolor="khaki", color="black"];
-    "roo_logging" [label="roo_logging\n1.6.1", fillcolor="khaki", color="red"];
+    "roo_logging" [label="roo_logging\n1.6.2", fillcolor="#b1dbab", color="black"];
     "roo_monitoring" [label="roo_monitoring\n1.2.0", fillcolor="#b1dbab", color="red"];
     "roo_onewire" [label="roo_onewire\n2.1.0", fillcolor="khaki", color="red"];
-    "roo_pb" [label="roo_pb\n1.0.1", fillcolor="khaki", color="black"];
+    "roo_pb" [label="roo_pb\n1.0.1", fillcolor="khaki", color="red"];
     "roo_powersafefs" [label="roo_powersafefs\n1.1.2", fillcolor="#b1dbab", color="black"];
     "roo_prefs" [label="roo_prefs\n2.0.4", fillcolor="khaki", color="red"];
     "roo_quantity" [label="roo_quantity\n1.1.12", fillcolor="#b1dbab", color="red"];
@@ -39,7 +39,7 @@ digraph dependencies {
     "roo_windows_wifi" [label="roo_windows_wifi\n2.1.0", fillcolor="#b1dbab", color="red"];
 
     // Dependencies
-    "roo_blink" -> "roo_logging";
+    "roo_blink" -> "roo_logging" [color=red, fontcolor=red, label="1.6.1\n(latest: 1.6.2)"];
     "roo_blink" -> "roo_scheduler";
     "roo_collections" -> "roo_testing";
     "roo_collections" -> "roo_backport";
@@ -55,9 +55,9 @@ digraph dependencies {
     "roo_fonts_basic" -> "roo_display";
     "roo_fonts_material" -> "roo_display";
     "roo_icons" -> "roo_display";
-    "roo_io" -> "roo_logging";
+    "roo_io" -> "roo_logging" [color=red, fontcolor=red, label="1.6.1\n(latest: 1.6.2)"];
     "roo_logging" -> "roo_flags";
-    "roo_logging" -> "roo_threads" [color=red, fontcolor=red, label="1.4.0\n(latest: 1.4.1)"];
+    "roo_logging" -> "roo_threads";
     "roo_monitoring" -> "roo_collections" [color=red, fontcolor=red, label="2.0.2\n(latest: 2.1.0)"];
     "roo_monitoring" -> "roo_io";
     "roo_onewire" -> "roo_scheduler";
@@ -65,7 +65,7 @@ digraph dependencies {
     "roo_pb" -> "roo_io";
     "roo_powersafefs" -> "roo_threads";
     "roo_prefs" -> "roo_io" [color=red, fontcolor=red, label="2.4.1\n(latest: 2.5.0)"];
-    "roo_quantity" -> "roo_logging";
+    "roo_quantity" -> "roo_logging" [color=red, fontcolor=red, label="1.6.1\n(latest: 1.6.2)"];
     "roo_rtc" -> "roo_io";
     "roo_scheduler" -> "roo_collections" [color=red, fontcolor=red, label="2.0.2\n(latest: 2.1.0)"];
     "roo_scheduler" -> "roo_threads" [color=red, fontcolor=red, label="1.4.0\n(latest: 1.4.1)"];
